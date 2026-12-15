@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.peter.twspopup">
+    <application android:label="TWS Glass Popup" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+        <activity android:name=".PopupActivity" android:exported="true" android:excludeFromRecents="true" android:launchMode="singleInstance">
+            <intent-filter>
+                <action android:name="com.peter.twspopup.SHOW" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
